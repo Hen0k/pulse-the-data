@@ -41,3 +41,4 @@ output/*.db
 # Misc
 *.local
 .cache/
+archived/
