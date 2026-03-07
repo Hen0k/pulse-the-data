@@ -42,3 +42,4 @@ output/*.db
 *.local
 .cache/
 archived/
+!experiment_outputs/*db
